@@ -1,4 +1,4 @@
-<img align="right" src="https://raw.githubusercontent.com/mohamedelkashef15/mohamedelkashef15/main/github-profile.png" width="30%">
+<img align="right" src="./programadora.png" width="30%">
 <h1>
   Hi There I'm Brenda!
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
@@ -62,9 +62,11 @@ I'm a Full Stack Developer and Programming student at Universidad Tecnológica N
 ![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeans&logoColor=white)
 ![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white)
 ![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-<!-- ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abdallah-el-sawy&hide_progress=true) -->
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abdallah-el-sawy&layout=compact)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=BrendaFlorenciaRomero&layout=compact&theme=tokyonight&hide_border=true)
+
 <br>
-<a href="https://komarev.com/ghpvc/?username=abdallah-el-sawy&style=for-the-badge">
-    <img src="https://komarev.com/ghpvc/?username=abdallah-el-sawy&style=for-the-badge">
+
+<a href="https://github.com/BrendaFlorenciaRomero">
+    <img src="https://komarev.com/ghpvc/?username=BrendaFlorenciaRomero&color=8A2BE2&style=for-the-badge&label=PROFILE+VIEWS">
 </a>
+
